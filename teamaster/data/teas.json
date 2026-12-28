@@ -1,0 +1,74 @@
+[
+  {
+    "id": "longjing",
+    "name_ru": "Лунцзин",
+    "name_en": "Longjing",
+    "category": "Зелёный",
+    "origin": "Ханчжоу, Чжэцзян",
+    "description": "Свежий чай с травянистым ароматом, ореховыми и сладкими оттенками.",
+    "water_temperature_c": 80,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 20,
+    "later_steeps": "Увеличивать время постепенно по вкусу."
+  },
+  {
+    "id": "biluochun",
+    "name_ru": "Би Ло Чунь",
+    "name_en": "Biluochun",
+    "category": "Зелёный",
+    "origin": "Дунтин, Цзянсу",
+    "description": "Ароматный зелёный чай с цветочными, фруктовыми и мягкими травянистыми нотами.",
+    "water_temperature_c": 80,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 20,
+    "later_steeps": "Увеличивать время постепенно по вкусу."
+  },
+  {
+    "id": "tieguanyin",
+    "name_ru": "Те Гуань Инь",
+    "name_en": "Tieguanyin",
+    "category": "Улун",
+    "origin": "Аньси, Фуцзянь",
+    "description": "Цветочный улун с фруктовой сладостью и чистым, продолжительным послевкусием.",
+    "water_temperature_c": 95,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 20,
+    "later_steeps": "Увеличивать время на 5–10 секунд."
+  },
+  {
+    "id": "dahongpao",
+    "name_ru": "Да Хун Пао",
+    "name_en": "Dahongpao",
+    "category": "Улун",
+    "origin": "Уишань, Фуцзянь",
+    "description": "Прожаренный горный улун с минеральными, древесными и фруктовыми оттенками.",
+    "water_temperature_c": 98,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 20,
+    "later_steeps": "Увеличивать время на 5–10 секунд."
+  },
+  {
+    "id": "baimudan",
+    "name_ru": "Бай Му Дань",
+    "name_en": "Baimudan",
+    "category": "Белый",
+    "origin": "Фудин, Фуцзянь",
+    "description": "Мягкий белый чай с цветочным ароматом и лёгкими фруктовыми нотами.",
+    "water_temperature_c": 90,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 25,
+    "later_steeps": "Увеличивать время постепенно по вкусу."
+  },
+  {
+    "id": "shu-puerh",
+    "name_ru": "Шу Пуэр",
+    "name_en": "Shu Pu-erh",
+    "category": "Постферментированный",
+    "origin": "Юньнань",
+    "description": "Насыщенный постферментированный чай с древесными и ореховыми оттенками.",
+    "water_temperature_c": 98,
+    "recommended_vessel_volume_ml": 120,
+    "first_steep_seconds": 20,
+    "later_steeps": "Увеличивать время на 5–10 секунд."
+  }
+]
